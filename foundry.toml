@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+remappings = ["@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/"]
+via_ir = true
+optimizer = true
+optimizer_runs = 200
+
+# zkSync 单独编译配置
+# 使用方法: FOUNDRY_PROFILE=zksync forge build --zksync
+[profile.zksync]
+src = "src/zksync"
+out = "zkout"
+libs = ["lib/era-contracts"]
+test = "test/zksync"
+script = "script/zksync"
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

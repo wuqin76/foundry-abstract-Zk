@@ -1,0 +1,11 @@
+# zkSync 专用配置文件
+# 使用方法: forge build --zksync --config-path foundry-zksync.toml
+
+[profile.default]
+src = "src/zksync"
+out = "zkout"
+libs = ["lib/era-contracts"]
+test = "test/zksync"
+script = "script/zksync"
+is-system = true
+via-ir = true
